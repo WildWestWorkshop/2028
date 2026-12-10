@@ -4,7 +4,14 @@ title: AI WILD West 2028
 subtitle: Artificial Intelligence Workshop on Inverse Problems, Learning, Imaging & Data Science in the West
 ---
 
-<p class="text-center"><strong>Second edition</strong><br>Dates and venue will be announced here.</p>
+<p style="text-align: center;"> 
+  <span style="font-size: larger;"><strong>CentraleSupélec, Rennes, France</strong></span>
+</p>
+
+<p style="text-align: center;">
+  <span style="font-size: larger;">Dates: to be announced</span>
+</p>
+
 
 ## About the workshop
 
