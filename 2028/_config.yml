@@ -7,6 +7,9 @@ navbar-links:
   2026 Edition: "https://wildwestworkshop.github.io/2026/"
 
 avatar: "/images/logoWS3-sansfond.png"
+
+navbar-extra:
+  - workshop-logo.html
 round-avatar: false
 
 social-network-links:
@@ -25,3 +28,4 @@ defaults:
       path: ""
     values:
       css: "/assets/css/custom.css"
+      show-avatar: false
