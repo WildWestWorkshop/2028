@@ -1,0 +1,27 @@
+title: AI WILD West 2028
+description: The second edition of the Artificial Intelligence Workshop on Inverse Problems, Learning, Imaging & Data Science in the West.
+baseurl: "/2028"
+
+navbar-links:
+  Home: "/"
+  2026 Edition: "https://wildwestworkshop.github.io/2026/"
+
+avatar: "/images/logoWS3-sansfond.png"
+round-avatar: false
+
+social-network-links:
+  email: "hong-phuong.dang@centralesupelec.fr"
+
+remote_theme: daattali/beautiful-jekyll@6.0.1
+markdown: kramdown
+plugins:
+  - jekyll-remote-theme
+
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      css: "/assets/css/custom.css"
